@@ -1,0 +1,10 @@
+{
+  "name": "codeassess-activity-tracking",
+  "version": "1.0.0",
+  "description": "Activity tracking for code-server coding assessments",
+  "private": true,
+  "dependencies": {
+    "chokidar": "^4.0.1",
+    "express": "^4.21.1"
+  }
+}
